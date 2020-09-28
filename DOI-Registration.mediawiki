@@ -27,7 +27,7 @@ Learn more about DOIs:
 ==There are two methods of creating new DOI’s:==
 
 1.  Create an XML or JSON file with all of the appropriate fields, using a template similar to the example at the end of this document and upload the file after entering basic unique DOI information.
-+  Enter all of the appropriate fields via the datacite form that includes all necessary fields.
+2.  Enter all of the appropriate fields via the datacite form that includes all necessary fields.
 
 Note:  My method was to create one DOI using the datacite form and filling in all necessary fields based on the collection information.  Once the DOI is created, download the Datacite XML form that is provided and create a template from their XML.  This is useful when multiple fields contain the same information, such as “Creator” information. Create a new file for each new DOI based on the template file and use the “Upload File” method for the remaining DOIs – you will be asked for the unique DOI information in the first fields and then you will upload the template file.
 
@@ -49,7 +49,7 @@ Note:  My method was to create one DOI using the datacite form and filling in al
 **  For example: https://orcid.org/0000-0001-7926-1673
 **  Affiliation:  Select from dropdown
 
-*  Title:  Collection Title – 
+*  Title:  Collection Title
 **  Type should be “Other”
 
 *  Publisher:  Should always be “HuBMAP Consortium”
@@ -73,5 +73,7 @@ Note:  My method was to create one DOI using the datacite form and filling in al
 **  Name Identifier: it you have the orcid id, the other fields will be filled in automatically
 **  Affiliation:  Select from dropdown
 
-*There may be an issue with entering affiliations.  The data is not saved in the XML file when I enter it.
-** There may be an issue with entering the uuid.  The data is not saved in the XML file when I enter it.
+Notes for DOI Fields:
+* There may be an issue with entering affiliations.  The data is not saved in the XML file when I enter it.
+
+[[Example XML File]]

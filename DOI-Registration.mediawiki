@@ -1,79 +1,77 @@
 =DOI Registration=
 
 ==Production Site:==
-URL:  doi.datacite.org/sign-in 
-HuBMAP Prefix: 10.35079
+*URL:  doi.datacite.org/sign-in 
+*HuBMAP Prefix: 10.35079
 
 ==Test Site:==
-URL:  doi.test.datacite.org/sign-in
-HuBMAP Prefix: 10.80478
+*URL:  doi.test.datacite.org/sign-in
+*HuBMAP Prefix: 10.80478
 
 ==Notes:==
-•	There can only be one login per repository
-•	You can upload xml or json, but our json doesn’t completely follow the datacite xml schema
-•	Supporting docs:
-o	https://support.datacite.org/docs/api
-o	https://schema.datacite.org/meta/kernel-4
-o	Domain = *
-o	Schema PDF:
-	https://schema.datacite.org/meta/kernel-4/doc/DataCite-MetadataKernel_v4.3.pdf
+*  There can only be one login per repository
+*  You can upload xml or json, but our json doesn’t completely follow the datacite xml schema
+*  Supporting docs:
+**  https://support.datacite.org/docs/api
+**  https://schema.datacite.org/meta/kernel-4
+**  Schema PDF:
+**  https://schema.datacite.org/meta/kernel-4/doc/DataCite-MetadataKernel_v4.3.pdf
 
 ==More Docs:==
 Learn more about DOIs:
-•	Official DOI Handbook
-•	The ANDS guide to DOIs
-•	Wikipedia article
+*  Official DOI Handbook
+*  The ANDS guide to DOIs
+*  Wikipedia article
 
 
 
 ==There are two methods of creating new DOI’s:==
 
-1.	Create an XML or JSON file with all of the appropriate fields, using a template similar to the example at the end of this document and upload the file after entering basic unique DOI information.
-2.	Enter all of the appropriate fields via the datacite form that includes all necessary fields.
+1. Create an XML or JSON file with all of the appropriate fields, using a template similar to the example at the end of this document and upload the file after entering basic unique DOI information.
+2. Enter all of the appropriate fields via the datacite form that includes all necessary fields.
+
 Note:  My method was to create one DOI using the datacite form and filling in all necessary fields based on the collection information.  Once the DOI is created, download the Datacite XML form that is provided and create a template from their XML.  This is useful when multiple fields contain the same information, such as “Creator” information. Create a new file for each new DOI based on the template file and use the “Upload File” method for the remaining DOIs – you will be asked for the unique DOI information in the first fields and then you will upload the template file.
 
 ==Required Fields for new DOIs:==
 
-DOI:  HuBMAP Prefix/Hubmap Display DOI  for example  10.35079/HBM686.WJGT.866
+*  DOI:  HuBMAP Prefix/Hubmap Display DOI  for example  10.35079/HBM686.WJGT.866
 
-State:  While testing the DOI entries, use the “Draft” state
+*  State:  While testing the DOI entries, use the “Draft” state
             When the registration is finalized, set the state to “Finished” and it will be registered and searchable.
 
-URL:  This is the URL that the DOI will be redirected to once registered.  Always use the following:
-https://entity.api.hubmapconsortium.org/collection/redirect/<display doi>
-Note:  DO NOT USE THE DOI PREFIX IN THE URL.
-Example:  https://entity.api.hubmapconsortium.org/collection/redirect/HBM289.PCBM.487
+*  URL:  This is the URL that the DOI will be redirected to once registered.  Always use the following:
+*  https://entity.api.hubmapconsortium.org/collection/redirect/<display doi>
+**  Note:  DO NOT USE THE DOI PREFIX IN THE URL.
+**  Example:  https://entity.api.hubmapconsortium.org/collection/redirect/HBM289.PCBM.487
 
-Creators*:  There can be multiple creators.  
-Name Identifier: it you have the orcid id, the other fields will be filled in automatically
-For example: https://orcid.org/0000-0001-7926-1673
-Affiliation:  Select from dropdown
+*  Creators*:  There can be multiple creators.  
+** Name Identifier: it you have the orcid id, the other fields will be filled in automatically
+**  For example: https://orcid.org/0000-0001-7926-1673
+**  Affiliation:  Select from dropdown
 
-Title:  Collection Title – 
-Type should be “Other”
+*  Title:  Collection Title – 
+*  Type should be “Other”
 
-Publisher:  Should always be “HuBMAP Consortium”
+*  Publisher:  Should always be “HuBMAP Consortium”
+**  Publication Year: Year of publication
 
-Publication Year: Year of publication
+*  Resource Type: Always “Data”
+**  ResourceTypeGeneral: Always “Collection”
 
-Resource Type: Always “Data”
-ResourceTypeGeneral: Always “Collection”
+*  Language: “en“- English
 
-Language: “en“- English
+*  Description:  Collection description
+**  Description Type:  always “TechnicalInfo”
 
+*  Related Identifiers:**  HuBMAP Collection UUID
+**  Related IdentifierType: always “Handle”
+**  RelationType: always “Describes”
+**  ResourceTypeGeneral: always “Collection”
 
-Description:  Collection description
-Description Type:  always “TechnicalInfo”
-
-Related Identifiers:**  HuBMAP Collection UUID
-Related IdentifierType: always “Handle”
-RelationType: always “Describes”
-ResourceTypeGeneral: always “Collection”
-
-Contributors:
-ContributorType: “Contact Person”
-Name Identifier: it you have the orcid id, the other fields will be filled in automatically
-Affiliation:  Select from dropdown
+*  Contributors:
+**  ContributorType: “Contact Person”
+**  Name Identifier: it you have the orcid id, the other fields will be filled in automatically
+**  Affiliation:  Select from dropdown
 
 *There may be an issue with entering affiliations.  The data is not saved in the XML file when I enter it.
 ** There may be an issue with entering the uuid.  The data is not saved in the XML file when I enter it.

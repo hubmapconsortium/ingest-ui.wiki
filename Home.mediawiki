@@ -1,0 +1,3 @@
+Welcome to the ingest-ui wiki!
+
+[[DOI Registration Documentation]]

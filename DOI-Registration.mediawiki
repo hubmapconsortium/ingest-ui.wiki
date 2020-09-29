@@ -1,14 +1,14 @@
 =DOI Registration=
 
-==Production Site:==
+==Production Site==
 *URL:  doi.datacite.org/sign-in 
 *HuBMAP Prefix: 10.35079
 
-==Test Site:==
+==Test Site==
 *URL:  doi.test.datacite.org/sign-in
 *HuBMAP Prefix: 10.80478
 
-==Notes:==
+==Notes==
 *  There can only be one login per repository
 *  You can upload xml or json, but our json doesn’t completely follow the datacite xml schema
 *  Supporting docs:
@@ -16,7 +16,7 @@
 **  https://schema.datacite.org/meta/kernel-4
 **  Schema PDF: https://schema.datacite.org/meta/kernel-4/doc/DataCite-MetadataKernel_v4.3.pdf
 
-==More Docs:==
+==More Docs==
 Learn more about DOIs:
 *  Official DOI Handbook
 *  The ANDS guide to DOIs
@@ -24,14 +24,14 @@ Learn more about DOIs:
 
 
 
-==There are two methods of creating new DOI’s:==
+==There are two methods of creating new DOI’s==
 
 #  Create an XML or JSON file with all of the appropriate fields, using a template similar to the example at the end of this document and upload the file after entering basic unique DOI information.
 #  Enter all of the appropriate fields via the datacite form that includes all necessary fields.
 
 Note:  My method was to create one DOI using the datacite form and filling in all necessary fields based on the collection information.  Once the DOI is created, download the Datacite XML form that is provided and create a template from their XML.  This is useful when multiple fields contain the same information, such as “Creator” information. Create a new file for each new DOI based on the template file and use the “Upload File” method for the remaining DOIs – you will be asked for the unique DOI information in the first fields and then you will upload the template file.
 
-==Required Fields for new DOIs:==
+==Required Fields for new DOIs==
 
 *  DOI:  HuBMAP Prefix/Hubmap Display DOI  for example  10.35079/HBM686.WJGT.866
 
@@ -40,7 +40,7 @@ Note:  My method was to create one DOI using the datacite form and filling in al
 **  When the registration is finalized, set the state to “Finished” and it will be registered and searchable.
 
 *  URL:  This is the URL that the DOI will be redirected to once registered.  Always use the following:
-**  https://entity.api.hubmapconsortium.org/collection/redirect/<<nowiki />display doi>
+**  https://entity.api.hubmapconsortium.org/collection/redirect/<nowiki><display doi></nowiki>
 **  Note:  DO NOT USE THE DOI PREFIX IN THE URL.
 **  Example:  https://entity.api.hubmapconsortium.org/collection/redirect/HBM289.PCBM.487
 

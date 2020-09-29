@@ -18,9 +18,9 @@
 
 ==More Docs==
 Learn more about DOIs:
-*  Official DOI Handbook
-*  The ANDS guide to DOIs
-*  Wikipedia article
+*  [http://www.doi.org/hb.html Official DOI Handbook]
+*  [http://www.ands.org.au/guides/doi The ANDS guide to DOIs]
+*  [https://en.wikipedia.org/wiki/Digital_object_identifier Wikipedia article]
 
 
 

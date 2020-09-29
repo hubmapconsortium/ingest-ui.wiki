@@ -40,7 +40,7 @@ Note:  My method was to create one DOI using the datacite form and filling in al
 **  When the registration is finalized, set the state to “Finished” and it will be registered and searchable.
 
 *  URL:  This is the URL that the DOI will be redirected to once registered.  Always use the following:
-**  https://entity.api.hubmapconsortium.org/collection/redirect/\<display doi\>
+**  https://entity.api.hubmapconsortium.org/collection/redirect/<<nowiki />display doi>
 **  Note:  DO NOT USE THE DOI PREFIX IN THE URL.
 **  Example:  https://entity.api.hubmapconsortium.org/collection/redirect/HBM289.PCBM.487
 

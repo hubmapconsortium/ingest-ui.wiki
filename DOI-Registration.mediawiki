@@ -76,4 +76,4 @@ Note:  My method was to create one DOI using the datacite form and filling in al
 Notes for DOI Fields:
 * There may be an issue with entering affiliations.  The data is not saved in the XML file when I enter it.
 
-[[Example XML File]]
+[[https://github.com/hubmapconsortium/ingest-ui/blob/master/HBM496.TWCK.764.xml Example XML File]]

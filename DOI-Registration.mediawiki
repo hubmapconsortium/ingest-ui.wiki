@@ -24,8 +24,8 @@ Learn more about DOIs:
 
 
 
-==There are two methods of creating new DOI’s==
-
+==How to Register DOI's==
+===There are two methods of creating new DOI’s===
 #  Create an XML or JSON file with all of the appropriate fields, using a template similar to the example at the end of this document and upload the file after entering basic unique DOI information.
 #  Enter all of the appropriate fields via the datacite form that includes all necessary fields.
 
